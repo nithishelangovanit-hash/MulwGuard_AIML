@@ -1,0 +1,125 @@
+@import "tailwindcss";
+
+@theme {
+  --color-navy-950: #07111F;
+  --color-navy-900: #0B1626;
+  --color-navy-850: #101D2E;
+  --color-navy-800: #15253A;
+  --color-navy-700: #1F334D;
+  --color-navy-600: #2C4666;
+  --color-cyan-glow: #06B6D4;
+  --color-cyan-bright: #22D3EE;
+  --color-blue-accent: #3B82F6;
+  --color-risk-low: #10B981;
+  --color-risk-medium: #F59E0B;
+  --color-risk-high: #EF4444;
+  --color-ink-primary: #E6EEF8;
+  --color-ink-secondary: #9BB0C9;
+  --color-ink-muted: #6E85A1;
+
+  --font-display: "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-sans: "DM Sans", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    min-height: 100%;
+    background-color: #07111F;
+    color: #E6EEF8;
+    font-family: "DM Sans", system-ui, sans-serif;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: "Plus Jakarta Sans", system-ui, sans-serif;
+    letter-spacing: -0.018em;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Subtle dark scrollbars */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: #07111F;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1F334D;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #2C4666;
+}
+
+/* Subtle grid surface for graph and login backgrounds */
+.bg-soc-grid {
+  background-image:
+    linear-gradient(to right, rgba(31, 51, 77, 0.25) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(31, 51, 77, 0.25) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+
+/* React Flow dark overrides */
+.react-flow__controls {
+  box-shadow: none !important;
+  border: 1px solid #1F334D !important;
+  border-radius: 6px !important;
+  overflow: hidden;
+  background: #0B1626 !important;
+}
+
+.react-flow__controls-button {
+  background: #0B1626 !important;
+  border-bottom: 1px solid #1F334D !important;
+  fill: #9BB0C9 !important;
+  color: #9BB0C9 !important;
+}
+
+.react-flow__controls-button:hover {
+  background: #15253A !important;
+  fill: #22D3EE !important;
+}
+
+.react-flow__minimap {
+  background: #0B1626 !important;
+  border: 1px solid #1F334D !important;
+  border-radius: 6px !important;
+}
+
+.react-flow__attribution {
+  display: none !important;
+}
+
+@keyframes subtleFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in {
+  animation: subtleFadeIn 260ms ease-out forwards;
+}
+
+@keyframes flowPulse {
+  0%, 100% {
+    stroke-opacity: 0.9;
+  }
+  50% {
+    stroke-opacity: 0.4;
+  }
+}

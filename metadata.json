@@ -1,0 +1,6 @@
+{
+  "name": "MULEGUARD",
+  "description": "Financial Fraud, Smurfing & Money Mule Detection Platform — interactive decision-support dashboard with ML experiment benchmarking, graph transaction intelligence, merchant behavioral analytics, and simulated investigation workflows.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
